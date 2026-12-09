@@ -65,7 +65,7 @@ def get_hgnc_sym(x):
 load_dotenv()
 
 #model = HuggingFaceEndpoint(repo_id="openai/gpt-oss-120b",task="text-generation")
-model = HuggingFaceEndpoint(repo_id="Qwen/Qwen2.5-7B-Instruct",task="text-generation",max_new_tokens=200,do_sample=False,)
+model = HuggingFaceEndpoint(repo_id="meta-llama/Llama-3.1-8B-Instruct",task="text-generation",max_new_tokens=200,do_sample=False,)
 llm = ChatHuggingFace(llm=model)
 # -------------------
 # 1. LLM
